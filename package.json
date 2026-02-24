@@ -1,0 +1,18 @@
+{
+  "name": "swp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vyapar-like Business Accounting & Billing Application",
+  "scripts": {
+    "dev": "pnpm --filter @swp/desktop dev",
+    "build": "pnpm -r build",
+    "build:desktop": "pnpm --filter @swp/desktop build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r clean"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+.env
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+*.log
+coverage/
+.turbo/
+release/
